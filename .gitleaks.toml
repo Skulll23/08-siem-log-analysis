@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Architecture phrase in the threat model, not a credential"
+regexTarget = "match"
+regexes = ['''raw/normalized separation, deduplication/suppression''']
