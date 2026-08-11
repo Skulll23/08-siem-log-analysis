@@ -1,0 +1,7 @@
+id: LF-PROC-002
+title: Suspicious signed-binary proxy execution
+severity: medium
+description: A commonly abused signed Windows binary appears in process telemetry; validate the arguments and parent.
+match:
+  process|in: ["rundll32.exe", "regsvr32.exe", "mshta.exe"]
+

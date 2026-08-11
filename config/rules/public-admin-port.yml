@@ -1,0 +1,8 @@
+id: LF-NET-001
+title: Public-source connection to administrative service
+severity: medium
+description: Firewall telemetry observed a connection to SSH or RDP from a non-lab source.
+match:
+  category: network
+  dst_port|in: [22, 3389]
+

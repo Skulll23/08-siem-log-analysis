@@ -1,0 +1,12 @@
+id: LF-AUTH-001
+title: Multiple failed authentications from one source
+severity: high
+description: Five or more authentication failures from one source within ten minutes.
+match:
+  category: authentication
+  action: failure
+threshold:
+  count: 5
+  within_minutes: 10
+  group_by: src_ip
+

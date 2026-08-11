@@ -1,0 +1,13 @@
+services:
+  log-forge:
+    build: .
+    ports: ["8007:8000"]
+    environment: {LOG_FORGE_DATABASE_URL: "sqlite:////app/data/siem.db"}
+    volumes: ["siem_data:/app/data", "./config:/app/config:ro"]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  siem_data:
+

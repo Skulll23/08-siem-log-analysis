@@ -1,0 +1,8 @@
+id: LF-PROC-001
+title: Encoded PowerShell command
+severity: high
+description: PowerShell command line contains an encoded-command switch.
+match:
+  process|contains: powershell
+  command_line|contains: ["-enc", "-encodedcommand"]
+

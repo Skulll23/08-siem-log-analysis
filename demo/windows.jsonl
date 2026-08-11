@@ -1,0 +1,4 @@
+{"timestamp":"2026-08-12T02:00:00Z","computer":"WIN-DEMO-01","EventID":1,"process":"powershell.exe","command_line":"powershell.exe -EncodedCommand SAFE_DEMO_ONLY","message":"SIMULATED PowerShell process event"}
+{"timestamp":"2026-08-12T02:01:00Z","computer":"WIN-DEMO-01","EventID":4688,"process":"rundll32.exe","command_line":"rundll32.exe shell32.dll,Control_RunDLL","message":"SIMULATED signed-binary telemetry"}
+{"timestamp":"2026-08-12T02:02:00Z","computer":"WIN-DEMO-01","EventID":4624,"user":"demo-user","src_ip":"10.10.0.5","message":"SIMULATED successful logon"}
+

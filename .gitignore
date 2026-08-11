@@ -1,0 +1,10 @@
+.venv/
+.DS_Store
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+data/*.db
+graphify-out/

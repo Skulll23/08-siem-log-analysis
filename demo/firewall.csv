@@ -1,0 +1,4 @@
+timestamp,hostname,action,src_ip,dst_ip,dst_port,message
+2026-08-12T02:05:00Z,fw-demo,allowed,198.51.100.44,10.10.0.20,3389,SIMULATED inbound RDP connection
+2026-08-12T02:06:00Z,fw-demo,denied,203.0.113.9,10.10.0.10,22,SIMULATED blocked SSH connection
+
